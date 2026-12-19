@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KRAKATAU POST: 8 sorties, 16 airstrips, 3 ash fronts, 12 refits, 18 feats</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #0b2e40;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #stage {
+    height: 100%; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 50% 38%, #17455e 0%, #0b2e40 62%, #06202f 100%);
+  }
+  canvas#game {
+    width: min(100vw, 177.78vh); height: min(56.25vw, 100vh);
+    display: block; border-radius: 6px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Krakatau Post flight game. Fly mail, medicine and one nervous goat across the Sunda Strait."></canvas>
+</div>
+<script src="src/data-sorties-cargo.js"></script>
+<script src="src/data-refits-feats.js"></script>
+<script src="src/world-islands.js"></script>
+<script src="src/flight-model.js"></script>
+<script src="src/input-controls.js"></script>
+<script src="src/audio-engine.js"></script>
+<script src="src/render-chase.js"></script>
+<script src="src/hud-instruments.js"></script>
+<script src="src/main-loop.js"></script>
+</body>
+</html>
